@@ -1,0 +1,6 @@
+@localhost=http://localhost:3000/api
+
+GET {{localhost}}/clientes/
+Content-Type: application/json
+
+{}
